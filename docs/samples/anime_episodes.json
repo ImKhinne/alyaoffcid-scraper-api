@@ -1,0 +1,37 @@
+{
+  "episode": [
+    {
+      "id": "4716",
+      "index": "220",
+      "title": "Episode 220",
+      "views": "13344",
+      "id_movie": "338",
+      "key_time": "2 Aug 2019",
+      "image": "https://img1.ak.crunchyroll.com/i/spire3-tmb/10423622ded8a32cb39a7be2e237fd841255513405",
+      "is_new": "0",
+      "is_book": 0
+    },
+    {
+      "id": "4717",
+      "index": "219",
+      "title": "Episode 219",
+      "views": "6881",
+      "id_movie": "338",
+      "key_time": "2 Aug 2019",
+      "image": "/assets/images/movie/episode/7e9ddab6fd0bc5af964749efa5f7b145.jpg",
+      "is_new": "0",
+      "is_book": 0
+    },
+    {
+      "id": "4718",
+      "index": "218",
+      "title": "Episode 218",
+      "views": "6000",
+      "id_movie": "338",
+      "key_time": "2 Aug 2019",
+      "image": "/assets/images/movie/episode/72a4c6c45e7ed695591a3a5db576ff3f.jpg",
+      "is_new": "0",
+      "is_book": 0
+    }
+  ]
+}

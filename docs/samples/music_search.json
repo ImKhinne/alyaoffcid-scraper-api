@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "engine": "ytmusic",
+  "items": [
+    {
+      "id": "yt_Kx7B-XvmFtE",
+      "title": "Believer",
+      "artist": "Imagine Dragons",
+      "album": "Evolve",
+      "dur": 205,
+      "image": "https://yt3.googleusercontent.com/weYQWfEwWNPOuAm34geXN1LkSYPlsJay78NnQgHC3PKsyZcdvBHIsMtqoFh3rioA4XgMdHMQd3h6vH6mbA=w544-h544-l90-rj"
+    },
+    {
+      "id": "yt_eCYFx2JVwCw",
+      "title": "BELIEVER",
+      "artist": "M.I.A.",
+      "album": "/\\/\\ /\\ Y /\\ (Deluxe Edition)",
+      "dur": 195,
+      "image": "https://yt3.googleusercontent.com/zSe_mY_Jw55qOO4V_9HgV0qq3tweCBMJI6SMaIbHL297vDTvh1bK8Nqo_t0v5wuspSXvZNsstT-fKRrO=w544-h544-l90-rj"
+    },
+    {
+      "id": "yt_NTOBJqfS5TI",
+      "title": "Believer (Album Mix)",
+      "artist": "BT",
+      "album": "Go Motion Picture Score",
+      "dur": 313,
+      "image": "https://yt3.googleusercontent.com/SSizZfq4zqpeKrqHgdXN1dGMiqMEI-X_YnmD0CMLZGpztBJx-PfZeFKcsU1XtEBJ-pWFNMJxucRYBuBG=w544-h544-l90-rj"
+    }
+  ]
+}

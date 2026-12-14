@@ -1,0 +1,25 @@
+{
+  "Items": [
+    {
+      "id_movie": "dh-renegade-immortal",
+      "title": "Renegade Immortal",
+      "image_poster": "https://i0.wp.com/anichin.co/wp-content/uploads/2023/09/Renegade-Immortal-Subtitle-Indonesia.webp?resize=247,350",
+      "status": "",
+      "type": "Donghua"
+    },
+    {
+      "id_movie": "dh-one-slash-to-the-heavens",
+      "title": "One Slash to the Heavens",
+      "image_poster": "https://i3.wp.com/anichin.co/wp-content/uploads/2026/07/One-Slash-to-the-Heavens.webp?resize=247,350",
+      "status": "",
+      "type": "Donghua"
+    },
+    {
+      "id_movie": "dh-swallowed-star",
+      "title": "Swallowed Star Season 3 dan 4",
+      "image_poster": "https://i1.wp.com/anichin.co/wp-content/uploads/2023/10/Swallowed-Star-Subtitle-Indonesia-Anichin-Mom.webp?resize=247,350",
+      "status": "",
+      "type": "Donghua"
+    }
+  ]
+}

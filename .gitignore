@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+_apk_dump/
+_web_dump/
+*.log
+.DS_Store
+coverage/
+test/**/__out__/
+test/out/

@@ -1,0 +1,582 @@
+{
+  "status": true,
+  "ok": true,
+  "creator": "Kyu:英俊的",
+  "locale": "in",
+  "total_dramas": 21,
+  "categories": [
+    {
+      "category_id": 449,
+      "category_name": "Cinta Pahit",
+      "category_slug": "Cinta-Pahit"
+    },
+    {
+      "category_id": 467,
+      "category_name": "Realitas",
+      "category_slug": "Realitas"
+    },
+    {
+      "category_id": 456,
+      "category_name": "Nikah Dulu Cinta Belakangan ",
+      "category_slug": "Nikah-Dulu-Cinta-Belakangan"
+    }
+  ],
+  "sections": [
+    {
+      "feed_section": "Untukmu",
+      "section_id": "bigList",
+      "section_name": "Drama Terpopuler",
+      "position": "homepage-banner",
+      "items": [
+        {
+          "drama_id": "41000119953",
+          "title": "Antara Gengsi dan Kasih Keluarga",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000120043/41000120043.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000120043/41000120043.jpg@w=240&h=400",
+          "description": "Di pesta ulang tahun pernikahan orang tuanya, seorang presiden direktur sukses dianggap sebagai orang rendahan, hadiah berlian dari dirinya disebut palsu, bahkan dia diusir dari meja pesta!",
+          "genre": [
+            "Wanita Tangguh"
+          ],
+          "category": "Wanita-Tangguh",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Family Bonds",
+            "Strong Female Lead"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 63,
+          "rating": null,
+          "popularity": 17178,
+          "view_count": 17178,
+          "view_count_display": "17.2K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000119953",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": "bigList",
+            "section_name": "Drama Terpopuler",
+            "section_position": "homepage-banner",
+            "display_position": 1,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        },
+        {
+          "drama_id": "41000109644",
+          "title": "Selamat Natal, Triliuner!",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000110328/41000110328.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000110328/41000110328.jpg@w=240&h=400",
+          "description": "Philip, presdir dari Grup Wharton dan investor dari Pabrik Mobil Ravenham, pulang ke rumah istrinya, Caroline, demi merayakan Natal setelah tiga tahun merantau. Tapi keluarga Caroline yang tak mengetahui identitas sejatinya, menghina dan me…",
+          "genre": [
+            "Urban"
+          ],
+          "category": "Urban",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Identitas Rahasia",
+            "Kembali Orang Kuat"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 59,
+          "rating": null,
+          "popularity": 14266,
+          "view_count": 14266,
+          "view_count_display": "14.3K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Pria",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000109644",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": "bigList",
+            "section_name": "Drama Terpopuler",
+            "section_position": "homepage-banner",
+            "display_position": 2,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        },
+        {
+          "drama_id": "41000107274",
+          "title": "Saat Terbangun, Tiba-tiba Sudah Jadi Istrinya",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107434/41000107434.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107434/41000107434.jpg@w=240&h=400",
+          "description": "Saat dirinya terbangun, Yasmin mendapati dirinya telah menikah dengan Patrik, pujaan hatinya! Namun, dia segera menyadari bahwa pernikahannya sedang terpuruk. Sebuah kecelakaan tragis telah membuatnya amnesia traumatis. Karena tidak ingin m…",
+          "genre": [
+            "Romansa"
+          ],
+          "category": "Romansa",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Love After Marriage",
+            "Underdog Story"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 62,
+          "rating": null,
+          "popularity": 10893,
+          "view_count": 10893,
+          "view_count_display": "10.9K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000107274",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": "bigList",
+            "section_name": "Drama Terpopuler",
+            "section_position": "homepage-banner",
+            "display_position": 3,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        }
+      ]
+    },
+    {
+      "feed_section": "Untukmu",
+      "section_id": 1268,
+      "section_name": "Drama yang Wajib Ditonton",
+      "position": "homepage",
+      "items": [
+        {
+          "drama_id": "41000104560",
+          "title": "Puncak Impian yang Terwujud ",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000106965/41000106965.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000106965/41000106965.jpg@w=240&h=400",
+          "description": "Saat pemeriksaan nilai ujian masuk universitas, Dusun Keluarga Harun membuka aula leluhur untuk memeriksa nilai dan memuja leluhur. Namun, Ari Harun dengan putrinya malah dipersulit oleh orang dusun, difitnah tanpa alasan. Ketika nilai akhi…",
+          "genre": [
+            "Romansa"
+          ],
+          "category": "Romansa",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Strong Female Lead",
+            "Revenge"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 80,
+          "rating": null,
+          "popularity": 19242,
+          "view_count": 19242,
+          "view_count_display": "19.2K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000104560",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": 1268,
+            "section_name": "Drama yang Wajib Ditonton",
+            "section_position": "homepage",
+            "display_position": 1,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        },
+        {
+          "drama_id": "41000105193",
+          "title": "Cinta di Luar Kesepakatan (Sulih Suara）",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105732/41000105732.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105732/41000105732.jpg@w=240&h=400",
+          "description": "Qiana Cooper, lahir dari keluarga terkemuka, menyembunyikan identitasnya. Dia menikahi John Collins, dan bercita-cita untuk menjalani kehidupan mandiri. Namun, untuk naik dalam hierarki sosial, John menceraikan Qiana. Digerakkan oleh kemara…",
+          "genre": [
+            "Romansa"
+          ],
+          "category": "Romansa",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Love After Marriage",
+            "Forced Love"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 90,
+          "rating": null,
+          "popularity": 17733,
+          "view_count": 17733,
+          "view_count_display": "17.7K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000105193",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": 1268,
+            "section_name": "Drama yang Wajib Ditonton",
+            "section_position": "homepage",
+            "display_position": 2,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        },
+        {
+          "drama_id": "41000104494",
+          "title": "Antara Cinta dan Kenyataan",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105351/41000105351.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105351/41000105351.jpg@w=240&h=400",
+          "description": "Jeevika dan Liam sudah menikah selama tiga tahun. Pada hari ulang tahun pernikahan mereka, Jeevika memergoki Liam dan Esha, cinta pertama Liam, berselingkuh. Dengan hati yang hancur, Jeevika mengajukan perceraian dan mengembalikan identitas…",
+          "genre": [
+            "Romansa"
+          ],
+          "category": "Romansa",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Second Chance",
+            "Revenge"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 85,
+          "rating": null,
+          "popularity": 12358,
+          "view_count": 12358,
+          "view_count_display": "12.4K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000104494",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": 1268,
+            "section_name": "Drama yang Wajib Ditonton",
+            "section_position": "homepage",
+            "display_position": 3,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        }
+      ]
+    },
+    {
+      "feed_section": "Untukmu",
+      "section_id": 1269,
+      "section_name": "Sedang Tren",
+      "position": "homepage",
+      "items": [
+        {
+          "drama_id": "41000100669",
+          "title": "Pernikahan Balas Dendam",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000101419/41000101419.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000101419/41000101419.jpg@w=240&h=400",
+          "description": "Kakak Cate, yaitu Rebecca, tidak hanya merebut pacar Cate, Ethan, tetapi juga merampas hak waris Cate. Terbakar oleh hasrat untuk balas dendam, Cate yang mabuk tiba-tiba memutuskan untuk merayu paman Ethan, yakni Shaun, yang kemudian terpik…",
+          "genre": [
+            "Balas Dendam"
+          ],
+          "category": "Balas-Dendam",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Revenge",
+            "Forbidden Love"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 48,
+          "rating": null,
+          "popularity": 11447,
+          "view_count": 11447,
+          "view_count_display": "11.4K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000100669",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": 1269,
+            "section_name": "Sedang Tren",
+            "section_position": "homepage",
+            "display_position": 1,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        },
+        {
+          "drama_id": "41000100701",
+          "title": "Pemberontak Belenggu Iblis",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000101429/41000101429.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000101429/41000101429.jpg@w=240&h=400",
+          "description": "Dijual oleh seseorang di dark web, membawa Nina Morgan bertemu dengan raja mafia, Max Luther, dalam permainan “Mencari Kekayaan”. Dia yang dulunya adalah seorang bangsawan, namun Nina sekarang terlibat dalam neraka oleh Max. Dia terjebak da…",
+          "genre": [
+            "Cinta Pahit",
+            "Cinta Segitiga",
+            "Romansa"
+          ],
+          "category": "Cinta-Pahit",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Forbidden Love",
+            "Hidden Identity"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 88,
+          "rating": null,
+          "popularity": 16274,
+          "view_count": 16274,
+          "view_count_display": "16.3K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000100701",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": 1269,
+            "section_name": "Sedang Tren",
+            "section_position": "homepage",
+            "display_position": 2,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        },
+        {
+          "drama_id": "41000100832",
+          "title": " Aku Ratu Hidupku Sendiri",
+          "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103442/41000103442.jpg",
+          "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103442/41000103442.jpg@w=240&h=400",
+          "description": "Putri Keluarga Gyu mengetahui kalau dia bukanlah putri kandung orang tuanya, di saat putri sebenarnya kembali, dia juga diusir dari Keluarga Gyu. Tidak disangka setelah orang tua kandungnya menjemputnya kembali, dia baru tahu kalau dirinya …",
+          "genre": [
+            "Manis"
+          ],
+          "category": "Manis",
+          "category_id": null,
+          "category_name": null,
+          "tags": [
+            "Family Bonds",
+            "Love After Marriage"
+          ],
+          "language": null,
+          "release_date": null,
+          "update_date": null,
+          "drama_status": "Completed",
+          "total_episodes": 98,
+          "rating": null,
+          "popularity": 19178,
+          "view_count": 19178,
+          "view_count_display": "19.2K",
+          "follow_count": null,
+          "author": "Webfic",
+          "type_one": "Wanita",
+          "aliases": [],
+          "protagonist": null,
+          "drama_badge": [],
+          "recommendation_status": "FOR_YOU_RECOMMENDED",
+          "web_url": "https://www.dramaboxapp.com/in/film/41000100832",
+          "feed": {
+            "feed_section": "Untukmu",
+            "section_id": 1269,
+            "section_name": "Sedang Tren",
+            "section_position": "homepage",
+            "display_position": 3,
+            "ranking_position": null,
+            "category_id": null,
+            "category_name": null
+          }
+        }
+      ]
+    }
+  ],
+  "dramas": [
+    {
+      "drama_id": "41000119953",
+      "title": "Antara Gengsi dan Kasih Keluarga",
+      "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000120043/41000120043.jpg",
+      "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000120043/41000120043.jpg@w=240&h=400",
+      "description": "Di pesta ulang tahun pernikahan orang tuanya, seorang presiden direktur sukses dianggap sebagai orang rendahan, hadiah berlian dari dirinya disebut palsu, bahkan dia diusir dari meja pesta!",
+      "genre": [
+        "Wanita Tangguh"
+      ],
+      "category": "Wanita-Tangguh",
+      "category_id": null,
+      "category_name": null,
+      "tags": [
+        "Family Bonds",
+        "Strong Female Lead"
+      ],
+      "language": null,
+      "release_date": null,
+      "update_date": null,
+      "drama_status": "Completed",
+      "total_episodes": 63,
+      "rating": null,
+      "popularity": 17178,
+      "view_count": 17178,
+      "view_count_display": "17.2K",
+      "follow_count": null,
+      "author": "Webfic",
+      "type_one": "Wanita",
+      "aliases": [],
+      "protagonist": null,
+      "drama_badge": [],
+      "recommendation_status": "FOR_YOU_RECOMMENDED",
+      "web_url": "https://www.dramaboxapp.com/in/film/41000119953",
+      "feed": {
+        "feed_section": "Untukmu",
+        "section_id": "bigList",
+        "section_name": "Drama Terpopuler",
+        "section_position": "homepage-banner",
+        "display_position": 1,
+        "ranking_position": null,
+        "category_id": null,
+        "category_name": null
+      }
+    },
+    {
+      "drama_id": "41000109644",
+      "title": "Selamat Natal, Triliuner!",
+      "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000110328/41000110328.jpg",
+      "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000110328/41000110328.jpg@w=240&h=400",
+      "description": "Philip, presdir dari Grup Wharton dan investor dari Pabrik Mobil Ravenham, pulang ke rumah istrinya, Caroline, demi merayakan Natal setelah tiga tahun merantau. Tapi keluarga Caroline yang tak mengetahui identitas sejatinya, menghina dan me…",
+      "genre": [
+        "Urban"
+      ],
+      "category": "Urban",
+      "category_id": null,
+      "category_name": null,
+      "tags": [
+        "Identitas Rahasia",
+        "Kembali Orang Kuat"
+      ],
+      "language": null,
+      "release_date": null,
+      "update_date": null,
+      "drama_status": "Completed",
+      "total_episodes": 59,
+      "rating": null,
+      "popularity": 14266,
+      "view_count": 14266,
+      "view_count_display": "14.3K",
+      "follow_count": null,
+      "author": "Webfic",
+      "type_one": "Pria",
+      "aliases": [],
+      "protagonist": null,
+      "drama_badge": [],
+      "recommendation_status": "FOR_YOU_RECOMMENDED",
+      "web_url": "https://www.dramaboxapp.com/in/film/41000109644",
+      "feed": {
+        "feed_section": "Untukmu",
+        "section_id": "bigList",
+        "section_name": "Drama Terpopuler",
+        "section_position": "homepage-banner",
+        "display_position": 2,
+        "ranking_position": null,
+        "category_id": null,
+        "category_name": null
+      }
+    },
+    {
+      "drama_id": "41000107274",
+      "title": "Saat Terbangun, Tiba-tiba Sudah Jadi Istrinya",
+      "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107434/41000107434.jpg",
+      "thumbnail_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107434/41000107434.jpg@w=240&h=400",
+      "description": "Saat dirinya terbangun, Yasmin mendapati dirinya telah menikah dengan Patrik, pujaan hatinya! Namun, dia segera menyadari bahwa pernikahannya sedang terpuruk. Sebuah kecelakaan tragis telah membuatnya amnesia traumatis. Karena tidak ingin m…",
+      "genre": [
+        "Romansa"
+      ],
+      "category": "Romansa",
+      "category_id": null,
+      "category_name": null,
+      "tags": [
+        "Love After Marriage",
+        "Underdog Story"
+      ],
+      "language": null,
+      "release_date": null,
+      "update_date": null,
+      "drama_status": "Completed",
+      "total_episodes": 62,
+      "rating": null,
+      "popularity": 10893,
+      "view_count": 10893,
+      "view_count_display": "10.9K",
+      "follow_count": null,
+      "author": "Webfic",
+      "type_one": "Wanita",
+      "aliases": [],
+      "protagonist": null,
+      "drama_badge": [],
+      "recommendation_status": "FOR_YOU_RECOMMENDED",
+      "web_url": "https://www.dramaboxapp.com/in/film/41000107274",
+      "feed": {
+        "feed_section": "Untukmu",
+        "section_id": "bigList",
+        "section_name": "Drama Terpopuler",
+        "section_position": "homepage-banner",
+        "display_position": 3,
+        "ranking_position": null,
+        "category_id": null,
+        "category_name": null
+      }
+    }
+  ]
+}

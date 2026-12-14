@@ -1,0 +1,172 @@
+{
+  "status": true,
+  "ok": true,
+  "creator": "Kyu:英俊的",
+  "locale": "in",
+  "drama_id": "41000119953",
+  "title": "Antara Gengsi dan Kasih Keluarga",
+  "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000120043/41000120043.jpg",
+  "thumbnail_url": "https://thwztvideo.dramaboxdb.com/10/3x4/34x0/340x0/34002100014/598614401_1/598614401.mp4.jpg",
+  "description": "Di pesta ulang tahun pernikahan orang tuanya, seorang presiden direktur sukses dianggap sebagai orang rendahan, hadiah berlian dari dirinya disebut palsu, bahkan dia diusir dari meja pesta!",
+  "genre": [
+    "Wanita Tangguh"
+  ],
+  "category": "Wanita Tangguh",
+  "category_id": 463,
+  "category_name": "Wanita Tangguh",
+  "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+  ],
+  "language": "in",
+  "release_date": "2025-08-17 15:00:01",
+  "update_date": "2025-08-17 15:00:01",
+  "drama_status": "Completed",
+  "total_episodes": 63,
+  "popularity": 853970,
+  "view_count": 853970,
+  "follow_count": 17672,
+  "author": null,
+  "type_one": null,
+  "aliases": [],
+  "protagonist": null,
+  "drama_badge": [],
+  "web_url": "https://www.dramaboxapp.com/in/film/41000119953",
+  "categories_detail": [
+    {
+      "category_id": 463,
+      "category_name": "Wanita Tangguh",
+      "category_slug": "wanita-tangguh"
+    }
+  ],
+  "ui_languages": [
+    "de",
+    "ar",
+    "th"
+  ],
+  "episodes_free_vip": {
+    "free": 16,
+    "vip": 47
+  },
+  "recommends": [
+    {
+      "drama_id": "41000103356",
+      "title": "Menemukan Kembali Cinta yang Hilang",
+      "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103828/41000103828.jpg",
+      "rating": null,
+      "genre": [
+        "Cinta Sejati"
+      ],
+      "tags": [
+        "Single Mom",
+        "Billionaire"
+      ],
+      "popularity": null,
+      "web_url": "https://www.dramaboxapp.com/in/film/41000103356"
+    },
+    {
+      "drama_id": "41000102849",
+      "title": "Pak Ogi, Istrimu Bukan Itu",
+      "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103503/41000103503.jpg",
+      "rating": null,
+      "genre": [
+        "Manis"
+      ],
+      "tags": [
+        "Hidden Identity",
+        "Playboy"
+      ],
+      "popularity": null,
+      "web_url": "https://www.dramaboxapp.com/in/film/41000102849"
+    },
+    {
+      "drama_id": "41000102839",
+      "title": "Aku Melintas dari Duniamu",
+      "cover_url": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103760/41000103760.jpg",
+      "rating": null,
+      "genre": [
+        "Romansa"
+      ],
+      "tags": [
+        "Second Chance",
+        "Revenge"
+      ],
+      "popularity": null,
+      "web_url": "https://www.dramaboxapp.com/in/film/41000102839"
+    }
+  ],
+  "episodes": [
+    {
+      "episode_id": "598481461",
+      "episode_number": 1,
+      "episode_title": "Episode 1",
+      "episode_title_original": "第一集",
+      "episode_duration": 94,
+      "episode_duration_ms": 93619,
+      "episode_access": "FREE",
+      "rank_index": 1,
+      "display_position": 1,
+      "update_time": "2026-12-04",
+      "unit_price": 0,
+      "is_new": false,
+      "video_id": "598614401_1",
+      "playback_type": "HLS_STREAM",
+      "stream_format": "HLS",
+      "video_resolution": "720p",
+      "stream_url_hls": "https://hwzthls.dramaboxdb.com/10/3x4/34x0/340x0/34002100014/598614401_1/m3u8/598614401.720p.m3u8?Expires=1797343200&Signature=qd7r-6tMSZlu22dXQyq4vDfV3lVMwuuR1jUyj9EgLoHCbSWXTLB-OrDJcRV6eYcYAY-yWGJgZi4cNFpgqHqWQig0wChk5sKDSFcd3BDu5nXgDTzVP…",
+      "stream_url_mp4": "https://hwvideoseo.dramaboxdb.com/10/3x4/34x0/340x0/34002100014/598614401_1/598614401.720p.narrowv3.mp4?Expires=1797343200&Signature=tVgmHIgVtuFcv7wF~OdidCK-k0zNxDegtCD5xuxpaaZ5KhMGZ6D4fWDf7sq9lLMe3upUtQiqe9F32KbBZXnFwIlteq96cqDTxhyTDLdwRdQ…",
+      "thumbnail_url": "https://thwztvideo.dramaboxdb.com/10/3x4/34x0/340x0/34002100014/598614401_1/598614401.mp4.jpg",
+      "preview_url": "https://thwztvideo.dramaboxdb.com/10/3x4/34x0/340x0/34002100014/598614401_1/598614401.mp4.jpg@w=100&h=135",
+      "drm_protection": false,
+      "playback_status": "AVAILABLE"
+    },
+    {
+      "episode_id": "598481462",
+      "episode_number": 2,
+      "episode_title": "Episode 2",
+      "episode_title_original": "第二集",
+      "episode_duration": 99,
+      "episode_duration_ms": 98910,
+      "episode_access": "FREE",
+      "rank_index": 2,
+      "display_position": 2,
+      "update_time": "2026-12-04",
+      "unit_price": 0,
+      "is_new": false,
+      "video_id": "598614402_1",
+      "playback_type": "HLS_STREAM",
+      "stream_format": "HLS",
+      "video_resolution": "720p",
+      "stream_url_hls": "https://hwzthls.dramaboxdb.com/20/3x4/34x0/340x0/34002100014/598614402_1/m3u8/598614402.720p.m3u8?Expires=1797343200&Signature=QmnAgfhGQ0z3SwIQxc7eu7B9c2jtcKFOPSrGUrssoDaeH2hjNzOEMpcdhTzVp6BLKVMdBWBKk6N1FOCubcGfz5SyDd8CIvo~Az0eSr5MJOcWJAgmK…",
+      "stream_url_mp4": "https://hwvideoseo.dramaboxdb.com/20/3x4/34x0/340x0/34002100014/598614402_1/598614402.720p.narrowv3.mp4?Expires=1797343200&Signature=lfkehU1aoqIDA0vdSe1WBDvOmiBzLTkhCDHhvTVii80Y9lqaA1d5DldNfisPr0FjsGVVs4qspfJjSBl3bj9Hy7vdSeT90EitTtNMTTRnFsQ…",
+      "thumbnail_url": "https://thwztvideo.dramaboxdb.com/20/3x4/34x0/340x0/34002100014/598614402_1/598614402.mp4.jpg",
+      "preview_url": "https://thwztvideo.dramaboxdb.com/20/3x4/34x0/340x0/34002100014/598614402_1/598614402.mp4.jpg@w=100&h=135",
+      "drm_protection": false,
+      "playback_status": "AVAILABLE"
+    },
+    {
+      "episode_id": "598481463",
+      "episode_number": 3,
+      "episode_title": "Episode 3",
+      "episode_title_original": "第三集",
+      "episode_duration": 163,
+      "episode_duration_ms": 163294,
+      "episode_access": "FREE",
+      "rank_index": 3,
+      "display_position": 3,
+      "update_time": "2026-12-04",
+      "unit_price": 0,
+      "is_new": false,
+      "video_id": "598614403_1",
+      "playback_type": "HLS_STREAM",
+      "stream_format": "HLS",
+      "video_resolution": "720p",
+      "stream_url_hls": "https://hwzthls.dramaboxdb.com/30/3x4/34x0/340x0/34002100014/598614403_1/m3u8/598614403.720p.m3u8?Expires=1797343200&Signature=Hme7C7JlvvGtr3vbq~p-HgCQXlLCbWglXQQhQ3K0ebdxjjES4~CTl6fRSYs99IWYmKp-nH6s6wyHNxuNFOIz7RCyZiYUtsSPDLiZ~7vurshEyEsWT…",
+      "stream_url_mp4": "https://hwvideoseo.dramaboxdb.com/30/3x4/34x0/340x0/34002100014/598614403_1/598614403.720p.narrowv3.mp4?Expires=1797343200&Signature=JOJ~hdI0PDWbX2Qb4UjVweDIgghsGRRZ5HtZ5Ujt4qBfiyviH3pQwzdC7i5o6TNyeMnz0TkDOmfhtfdCUkiQkNQgKkN0TYGzVxexgWztU4j…",
+      "thumbnail_url": "https://thwztvideo.dramaboxdb.com/30/3x4/34x0/340x0/34002100014/598614403_1/598614403.mp4.jpg",
+      "preview_url": "https://thwztvideo.dramaboxdb.com/30/3x4/34x0/340x0/34002100014/598614403_1/598614403.mp4.jpg@w=100&h=135",
+      "drm_protection": false,
+      "playback_status": "AVAILABLE"
+    }
+  ]
+}

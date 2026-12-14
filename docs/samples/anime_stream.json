@@ -1,0 +1,61 @@
+{
+  "episode": {
+    "id": "338",
+    "index": "2",
+    "title": "Episode 2",
+    "views": "3147",
+    "id_movie": "45",
+    "key_time": "2 Aug 2019",
+    "image": "/assets/images/movie/episode/b11571fd85cf9eff874a479987990117.jpg"
+  },
+  "next": {
+    "id": "337",
+    "index": "3",
+    "title": "Episode 3",
+    "views": "3783",
+    "id_movie": "45",
+    "key_time": "2 Aug 2019",
+    "image": "/assets/images/movie/episode/3ebf43f09df249c4402aa78b9d6a796d.jpg_full.jpg"
+  },
+  "all": [
+    {
+      "name": "RAPSODI",
+      "quality": "720p",
+      "type": "direct",
+      "url": "https://storages.animein.net/Koutetsujou%20no%20Kabaneri%20Unato%20Kessen%2F2-720p-1736511750752.mp4"
+    },
+    {
+      "name": "NANIMEX",
+      "quality": "480p",
+      "type": "semi",
+      "url": "https://new.uservideo.xyz/file/nanime.koutetsujou.no.kabaneri.unato.kessen.e.02.480p.sub.indo.mp4?embed=true&autoplay=true"
+    },
+    {
+      "name": "RAPSODI",
+      "quality": "360p",
+      "type": "direct",
+      "url": "https://storages.animein.net/Koutetsujou%20no%20Kabaneri%20Unato%20Kessen%2F2-360p-1736511750754.mp4"
+    }
+  ],
+  "servers": [
+    {
+      "name": "NANIMEX",
+      "quality": "480p",
+      "embed": "https://new.uservideo.xyz/file/nanime.koutetsujou.no.kabaneri.unato.kessen.e.02.480p.sub.indo.mp4?embed=true&autoplay=true"
+    }
+  ],
+  "downloads": [
+    {
+      "name": "RAPSODI",
+      "quality": "720p",
+      "url": "https://storages.animein.net/Koutetsujou%20no%20Kabaneri%20Unato%20Kessen%2F2-720p-1736511750752.mp4",
+      "size": null
+    },
+    {
+      "name": "RAPSODI",
+      "quality": "360p",
+      "url": "https://storages.animein.net/Koutetsujou%20no%20Kabaneri%20Unato%20Kessen%2F2-360p-1736511750754.mp4",
+      "size": "43.3615"
+    }
+  ]
+}

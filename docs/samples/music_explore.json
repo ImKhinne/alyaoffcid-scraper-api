@@ -1,0 +1,116 @@
+{
+  "ok": true,
+  "buttons": [
+    {
+      "kind": "category",
+      "b": "FEmusic_new_releases",
+      "title": "New releases",
+      "subtitle": "",
+      "image": ""
+    },
+    {
+      "kind": "category",
+      "b": "FEmusic_charts",
+      "params": "sgYPRkVtdXNpY19leHBsb3Jl",
+      "title": "Charts",
+      "subtitle": "",
+      "image": ""
+    },
+    {
+      "kind": "category",
+      "b": "FEmusic_moods_and_genres",
+      "title": "Moods & genres",
+      "subtitle": "",
+      "image": ""
+    }
+  ],
+  "sections": [
+    {
+      "title": "New albums & singles",
+      "tracks": [],
+      "cards": [
+        {
+          "kind": "album",
+          "b": "MPREb_a7ozpbMXi1v",
+          "title": "Pisteando Con La Regida, Vol. 4",
+          "subtitle": "Album • Fuerza Regida",
+          "image": "https://yt3.googleusercontent.com/i3PrRpbnx_mPj00nhNd1LVia6AN8GW7Uy4GaxwFxDn4Kc8bTroZVKJIqatXtjKWELF3tHm8r9nS2Qmw=w544-h544-l90-rj"
+        },
+        {
+          "kind": "album",
+          "b": "MPREb_83vk60m1lfy",
+          "title": "Navidad Explosiva",
+          "subtitle": "Album • La Sonora Dinamita",
+          "image": "https://yt3.googleusercontent.com/jlKu4Ke55GLPIggRWIWwVsXlksPwBdp1bTYXoeo1FMcyDawgeA9hAEVzhXmdcEyoANtVACGvaPjCZPRz=w544-h544-l90-rj"
+        },
+        {
+          "kind": "album",
+          "b": "MPREb_M60gVPk5Eyx",
+          "title": "Southern Soul",
+          "subtitle": "Album • Sir Charles Jones",
+          "image": "https://yt3.googleusercontent.com/Erj61dXeZicz00IdbozH9fOi0fGjfXNWfWi234O-GDousbF_QvwYu3MYPMNl9bjoBbUEI6_A831KoLadwg=w544-h544-l90-rj"
+        }
+      ]
+    },
+    {
+      "title": "Trending",
+      "tracks": [
+        {
+          "id": "yt_yBLebDvxH_U",
+          "title": "THE PERFECT NIGHT (Live)",
+          "artist": "Fuerza Regida, Neton Vega",
+          "album": "",
+          "dur": 0,
+          "image": "https://i.ytimg.com/vi/yBLebDvxH_U/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3nLyKFq1c553bococue3trSZVNt6A"
+        },
+        {
+          "id": "yt_hdpP_cEts5c",
+          "title": "LNMLDM",
+          "artist": "Hades66",
+          "album": "",
+          "dur": 0,
+          "image": "https://i.ytimg.com/vi/hdpP_cEts5c/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3n8iLE_hTuaeSBeoA0D62kr1GDBtQ"
+        },
+        {
+          "id": "yt_cIXnslm1D9Y",
+          "title": "Suzuki",
+          "artist": "Fuerza Regida",
+          "album": "Grand Theft Auto VI: The Album",
+          "dur": 0,
+          "image": "https://yt3.googleusercontent.com/lrPYrxykrUQ4aUbE66LkODTItSBww2RTapK3BqMMlHmn1QtZ8_FaQ9QUSFn4MTWLJFWA94yJFom1eiY=w544-h544-l90-rj"
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "New music videos",
+      "tracks": [
+        {
+          "id": "yt_f5UbFtYJ7Sg",
+          "title": "LYVANTO - Silent Empire",
+          "artist": "LYVANTO",
+          "album": "",
+          "dur": 0,
+          "image": "https://i.ytimg.com/vi/f5UbFtYJ7Sg/hq720.jpg?sqp=-oaymwEKCKAGEMIDIABIWg&rs=AMzJL3kseDM4D8JTwyYjNe4x-8obnKLj9A"
+        },
+        {
+          "id": "yt_Ornxnfm_zl4",
+          "title": "Seven Graves Beneath the Cypress",
+          "artist": "CROODEK FOLK",
+          "album": "",
+          "dur": 0,
+          "image": "https://i.ytimg.com/vi/Ornxnfm_zl4/hq720.jpg?sqp=-oaymwEKCKAGEMIDIABIWg&rs=AMzJL3nWyrEVElM7eBSgloM9PM6kHnDXGA"
+        },
+        {
+          "id": "yt_2eb3ucbpfeo",
+          "title": "POETA - PERFECTO (Cap. 1: Jesucristo Es Rey)",
+          "artist": "Poeta Callejero",
+          "album": "",
+          "dur": 0,
+          "image": "https://i.ytimg.com/vi/2eb3ucbpfeo/hq720.jpg?sqp=-oaymwEKCKAGEMIDIABIWg&rs=AMzJL3mPHkxxAmQbEbJofTUGvU0s1qIPfw"
+        }
+      ],
+      "cards": []
+    }
+  ]
+}

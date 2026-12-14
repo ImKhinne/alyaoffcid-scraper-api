@@ -1,0 +1,25 @@
+{
+  "movie": [
+    {
+      "id_movie": "426",
+      "title": "One Piece",
+      "image_poster": "https://xyz-api.animein.net//assets_xyz/images/movie/poster/3b58031b55ceb0a20b1cb56c20933153.jpg",
+      "matched": true,
+      "time": "00:00"
+    },
+    {
+      "id_movie": "6610",
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "image_poster": "https://xyz-api.animein.net//assets_xyz/images/movie/poster/72febc73f0749bf36275f856e7c07ea0.jpg",
+      "matched": true,
+      "time": "00:30"
+    },
+    {
+      "id_movie": "6494",
+      "title": "Dragon Ball Super: Beerus",
+      "image_poster": "https://xyz-api.animein.net//assets_xyz/images/movie/poster/61214c931112933e239421f651872144.jpg",
+      "matched": true,
+      "time": "01:00"
+    }
+  ]
+}

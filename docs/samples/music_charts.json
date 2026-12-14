@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "country": "ID",
+  "songs": [],
+  "videos": [],
+  "trending": [],
+  "artists": [
+    {
+      "kind": "artist",
+      "b": "UCrXRY_7SVVmc6TykwhRGUNQ",
+      "title": "Denny Caknan",
+      "subtitle": "7.15M subscribers",
+      "image": "https://lh3.googleusercontent.com/woWOuYcLDhSRRyFn6kNHJtaiGpD3dW2SnYZanXVdqe96T9Qs1Bt1GchfV73HsIJq2R013krAX3DyLA=w544-h544-l90-rj"
+    },
+    {
+      "kind": "artist",
+      "b": "UCFAoslxAx04SAVEDrJpnTlQ",
+      "title": "Jeyma Monica",
+      "subtitle": "151K subscribers",
+      "image": "https://yt3.googleusercontent.com/bvyL20qNCEjSk27Xjdql5N9grdwhDxjrGWh2FJOKErNEU7XeHj_8xtbPD8aUGl3-3U17lPL2eQ=w544-h544-l90-rj"
+    },
+    {
+      "kind": "artist",
+      "b": "UC2ArcMzVC3E4X_hTXpQNzlg",
+      "title": "Raim laode",
+      "subtitle": "1.38M subscribers",
+      "image": "https://lh3.googleusercontent.com/WP-k6kFk2XdH_l41tw8zWFNe9M-TVTnmfPCuqHJLj5apoMbsfUz6-UR9ICwspp2chE6_ra2ZB-nccA=w544-h544-l90-rj"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Video charts",
+      "tracks": [],
+      "cards": [
+        {
+          "kind": "playlist",
+          "b": "VLOLAK5uy_n7Ig_LAUbKE6_ZeQ1pwHmJcEhwX7BekBo",
+          "title": "Trending 20 Indonesia",
+          "subtitle": "Chart • YouTube Charts",
+          "image": "https://yt3.googleusercontent.com/B7L9SJFNjQEWxbiDwQSR-n-0qBTvqv6SNlfUyLES6kb_Yx4vvqbvSoZ5TZ_hi_I6gMoi1fPuOQ=s576"
+        },
+        {
+          "kind": "playlist",
+          "b": "VLPL4fGSI1pDJn4lW6MJA2q37CfnraqAizqE",
+          "title": "Daily Top Music Videos - Indonesia",
+          "subtitle": "Chart • YouTube Charts",
+          "image": "https://yt3.googleusercontent.com/M6tCjcnlRALKSA-nNPGWJeku0qemvhk_idjwNm6A6OrxM9TVRo0EOO4f86XG8I_dDP13V7XPgw8=s576"
+        },
+        {
+          "kind": "playlist",
+          "b": "VLPL4fGSI1pDJn5QPpj0R4vVgRWk8sSq549G",
+          "title": "Top 100 Music Videos Indonesia",
+          "subtitle": "Chart • YouTube Charts",
+          "image": "https://yt3.googleusercontent.com/_4iod7E9WBTpQgyhTNzwCDlXfCaOMtKJjWG0SXvhb8QaB2RiED4BB-RiDjrRm9xk8d2nqIVkwoAG=s576"
+        }
+      ]
+    },
+    {
+      "title": "Top artists",
+      "tracks": [],
+      "cards": [
+        {
+          "kind": "artist",
+          "b": "UCrXRY_7SVVmc6TykwhRGUNQ",
+          "title": "Denny Caknan",
+          "subtitle": "7.15M subscribers",
+          "image": "https://lh3.googleusercontent.com/woWOuYcLDhSRRyFn6kNHJtaiGpD3dW2SnYZanXVdqe96T9Qs1Bt1GchfV73HsIJq2R013krAX3DyLA=w544-h544-l90-rj"
+        },
+        {
+          "kind": "artist",
+          "b": "UCFAoslxAx04SAVEDrJpnTlQ",
+          "title": "Jeyma Monica",
+          "subtitle": "151K subscribers",
+          "image": "https://yt3.googleusercontent.com/bvyL20qNCEjSk27Xjdql5N9grdwhDxjrGWh2FJOKErNEU7XeHj_8xtbPD8aUGl3-3U17lPL2eQ=w544-h544-l90-rj"
+        },
+        {
+          "kind": "artist",
+          "b": "UC2ArcMzVC3E4X_hTXpQNzlg",
+          "title": "Raim laode",
+          "subtitle": "1.38M subscribers",
+          "image": "https://lh3.googleusercontent.com/WP-k6kFk2XdH_l41tw8zWFNe9M-TVTnmfPCuqHJLj5apoMbsfUz6-UR9ICwspp2chE6_ra2ZB-nccA=w544-h544-l90-rj"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "data": {
+    "total": 712,
+    "data": [
+      {
+        "title_no": 11721,
+        "title": "Survivalism",
+        "author": "",
+        "genre": "Fantasi",
+        "image": "https://webtoon-phinf.pstatic.net/20261120_247/1795148198089KAx6m_JPEG/4Thumb_Poster.jpg?type=q70",
+        "likes": 15105,
+        "day": "Senin",
+        "url": "https://m.webtoons.com/id/fantasy/survivalism/list?title_no=11721"
+      },
+      {
+        "title_no": 11163,
+        "title": "Unofficial Campus Couple",
+        "author": "",
+        "genre": "Romantis",
+        "image": "https://webtoon-phinf.pstatic.net/20260915_165/17894586651362JOdB_JPEG/0Thumb_Poster.jpg?type=q70",
+        "likes": 50854,
+        "day": "Senin",
+        "url": "https://m.webtoons.com/id/romance/unofficial-campus-couple/list?title_no=11163"
+      },
+      {
+        "title_no": 11707,
+        "title": "My Perfect Senior's Secret",
+        "author": "",
+        "genre": "Romantis",
+        "image": "https://webtoon-phinf.pstatic.net/20261029_77/1793239873866OKPYV_JPEG/011707_Thumb_Poster.jpg?type=q70",
+        "likes": 64234,
+        "day": "Senin",
+        "url": "https://m.webtoons.com/id/romance/my-perfect-seniors-secret/list?title_no=11707"
+      }
+    ]
+  }
+}

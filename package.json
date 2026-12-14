@@ -1,0 +1,38 @@
+{
+  "name": "alyaoffcid-scraper",
+  "version": "1.0.0",
+  "description": "Unofficial Node.js (ESM) scraper / API client for Alya Community (alyaoffcid.my.id) anime, dracin, komik, music & downloader endpoints. Zero runtime dependencies, native fetch.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./modules/*": "./src/modules/*.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "smoke": "node test/smoke.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "alyaoffcid",
+    "alya-community",
+    "scraper",
+    "anime",
+    "dracin",
+    "komik",
+    "webtoon",
+    "dramabox",
+    "animein",
+    "ytmusic",
+    "api-client",
+    "esm"
+  ],
+  "license": "MIT",
+  "author": "reverse-engineering research",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImKhinne/alyaoffcid-scraper-api"
+  }
+}

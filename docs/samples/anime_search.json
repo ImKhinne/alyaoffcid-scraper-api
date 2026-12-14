@@ -1,0 +1,55 @@
+{
+  "movie": [
+    {
+      "id": "338",
+      "title": "Naruto",
+      "synopsis": "Naruto adalah sebuah serial manga karya Masashi Kishimoto yang diadaptasi menjadi serial anime. Manga Naruto bercerita seputar kehidupan tokoh utamanya, Naruto Uzumaki, seorang ninja yang hiperaktif, periang, dan ambisius yang ingin mewujud…",
+      "synonyms": "Naruto, ナルト",
+      "image_poster": "https://api.animein.net/assets/images/movie/poster/295dd482fec9bd9fef9e53711e9154f8.jpg",
+      "image_cover": "https://api.animein.net//assets/images/movie/cover/2b8accef9f13333c68bf52c54bff8b71.jpg",
+      "type": "SERIES",
+      "year": "2007",
+      "day": "RANDOM",
+      "status": "FINISHED",
+      "views": "2305092",
+      "favorites": "10612",
+      "aired_start": "2002-10-03",
+      "key_status": "active",
+      "genre": "Action,Adventure,Drama,Fantasy,Martial Arts,Shounen"
+    },
+    {
+      "id": "339",
+      "title": "Naruto SD: Rock Lee no Seishun Full-Power Ninden",
+      "synopsis": "Dunia shinobi yang kompetitif terbukti menjadi tantangan bagi Rock Lee, yang tidak memiliki kemampuan yang biasanya dibutuhkan. Untuk mengimbangi kekurangan ini, ninja muda ini dengan gigih menjalani pelatihan berat untuk mengasah keterampi…",
+      "synonyms": "NARUTO Spin-Off: Rock Lee & His Ninja Pals, ナルトSD ロック・リーの青春フルパワー忍伝",
+      "image_poster": "https://api.animein.net//assets/images/movie/poster/907d9203992798d33aad0d4733b04d7c.jpg",
+      "image_cover": "https://api.animein.net//assets/images/movie/cover/261d959de1c5ffec06d694ac9114563c.jpg",
+      "type": "SERIES",
+      "year": "2013",
+      "day": "RANDOM",
+      "status": "FINISHED",
+      "views": "30475",
+      "favorites": "1934",
+      "aired_start": "2012-04-03",
+      "key_status": "active",
+      "genre": "Action,Comedy,Shounen,Parody"
+    },
+    {
+      "id": "340",
+      "title": "Naruto Shippuuden: Sunny Side Battle",
+      "synopsis": "penuh komedi dengan plot berkisar pada dua bersaudara Uchiha, Mangekyou Sharingan, ayam, dan telur goreng.",
+      "synonyms": "Naruto: Shippuuden - Jump Festa 2013 Special, Naruto: Shippuuden - Jump Super Anime Tour 2013 Special, ナルト-NARUTO-疾風伝 サニー・サイド・バトル",
+      "image_poster": "https://xyz-api.animein.net//assets_xyz/images/movie/poster/fb3f7bf326f7f068580273220213bc1b.jpg",
+      "image_cover": "https://api.animein.net//assets/images/movie/cover/3a83a814a6d8dbbe849efb334bb360ad.jpg",
+      "type": "SPECIAL",
+      "year": "UNKNOWN",
+      "day": "RANDOM",
+      "status": "FINISHED",
+      "views": "12924",
+      "favorites": "1457",
+      "aired_start": "2013-10-06",
+      "key_status": "active",
+      "genre": "Action,Comedy,Martial Arts,Shounen,Super Power"
+    }
+  ]
+}
